@@ -1,0 +1,6 @@
+.venv/
+.calisma/
+.ipynb_checkpoints/
+__pycache__/
+veri/*.zip
+veri/*.csv

@@ -1,0 +1,6 @@
+pyspark==4.0.1
+graphframes-py==0.10.1
+notebook==7.4.7
+nbclient==0.10.2
+ipykernel==6.30.1
+kafka-python==2.2.15
